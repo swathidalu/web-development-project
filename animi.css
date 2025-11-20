@@ -1,0 +1,98 @@
+*{
+    padding:0%;
+    margin:0%;
+}
+body{
+    
+    background-color: black;
+}
+h1{
+    text-align: center;
+    letter-spacing: 5px;
+    font-size: 90px;
+    margin-left: 15%;
+    padding-top: 15%;
+   text-transform: uppercase;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.tectAnimation{
+    margin-left: 10%;
+    background-image: linear-gradient(purple,white,hotpink,white,purple);
+    background-size: 1500px;
+    background-position: 1500px;
+    color:transparent;
+    float:left;
+    background-clip: text;
+    -webkit-background-clip: text;
+    animation-name: tectAni;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+.S{
+    animation-delay: 0.1s;
+    animation-direction: alternate;
+}
+.W{
+    animation-delay: 0.5s;
+    animation-direction: alternate-reverse;
+}
+.A{
+    animation-delay: 0.3s;
+    animation-direction: alternate-reverse;
+}
+.T{
+    animation-delay: 0.9s;
+    animation-direction: alternate;
+}
+.H{
+    animation-delay: 0.11s;
+    animation-direction: alternate;
+}
+.I{
+    animation-delay: 0.13s;
+    animation-direction: alternate-reverse;
+}
+@keyframes tectAni {
+    0%{
+        background-position: 1500px;
+        transform: translate(0px,-2000px);
+    }
+    40%{
+        transform: translate(0px,0px);
+    }
+    45%{
+        transform:translate(0px,-100px) ;
+    }
+    50%{
+        transform:translate(0px,-100px)
+        rotate(45deg) skewX(-15deg);
+    }
+    55%{
+        transform:translate(0px,-100px)
+        rotate(-45deg) skewX(15deg);
+    }
+    70%{
+        transform:translate(0px,0px) rotate(0deg) rotateY(180deg) skewX(0deg);
+    }
+    80%{
+        transform: translate(0px,0px) rotate(150px) rotateY(150deg) rotateX(150deg) skewY(20deg);
+        text-shadow: none;
+        -webkit-text-stroke: none;
+        color: transparent;
+    }
+    95%{
+        text-shadow: 0px 0px 5px gold;
+        color: gold;
+        -webkit-text-stroke:1px gold;
+    }
+    100%{
+        background-position: 0px;
+        transform: translate(0px,0px) rotate(00deg) rotateY(00deg) rotateX(00deg) skewY(00deg);
+        color: gold;
+        -webkit-text-stroke: 1px gold;
+        text-shadow: 0px 0px 50px gold;
+    }
+
+    }
+    
+    
